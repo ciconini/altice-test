@@ -1,0 +1,16 @@
+<div class="row">
+  <div class="col-6 offset-3">
+    <div class="card mt-5">
+      <div class="card-header">
+        Results
+      </div>
+      <div class="">
+        <div class="labseq-list">
+          @for(item of result; track $index) {
+            <div class="labseq-item">{{returnType === 'list' ? `${$index}:` : ''}} {{item}}</div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

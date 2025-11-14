@@ -1,0 +1,10 @@
+.labseq-list {
+  max-height: 400px;
+  overflow-y: auto;
+  .labseq-item {
+    text-align: center;
+    font-size: 16px;
+    font-family: monospace;
+    padding: .5rem 0;
+  }
+}
