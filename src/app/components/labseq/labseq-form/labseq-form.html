@@ -1,15 +1,15 @@
 <div class="row">
-  <div class="col-6 offset-3">
+  <div class="col-lg-6 col-sm-12 offset-lg-3 offset-sm-0">
     <div class="card">
       <div class="card-body">
         <form (ngSubmit)="onSubmit()" [formGroup]="form">
           <div class="row">
-            <div class="col-6">
+            <div class="col-lg-6 col-sm-4">
               <div class="form-group">
                 <input type="number" min="0" id="quantity" formControlName="quantity" class="form-control" placeholder="Insert quantity of positions of labseq"/>
               </div>
             </div>
-            <div class="col-3">
+            <div class="col-lg-3 col-sm-4">
               <div class="btn-group" role="group">
                 <input type="radio" class="btn-check" value="list" formControlName="returnType" id="return-list" checked>
                 <label class="btn btn-outline-primary" for="return-list">List</label>
@@ -17,7 +17,7 @@
                 <label class="btn btn-outline-primary" for="return-value">Position</label>
               </div>
             </div>
-            <div class="col-2">
+            <div class="col-lg-3 col-sm-4">
               <button type="submit" class="btn btn-primary">Calculate</button>
             </div>
           </div>
